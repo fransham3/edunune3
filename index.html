@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eduardo Núñez Núñez | Ingeniero en Informática - CV Profesional</title>
+    <meta name="description" content="CV profesional de Eduardo Núñez Núñez. Ingeniero en Informática con experiencia en desarrollo de software, soluciones digitales y tecnología." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      html { scroll-behavior: smooth; }
+      .sf-page {
+        --sf-navy: #0c2340;
+        --sf-ocean: #1f6fb2;
+        --sf-light: #3d93d5;
+        --sf-sky: #d9eaf8;
+        --sf-ice: #f4f8fc;
+        --sf-muted: #5f7387;
+        --sf-line: #d7e3ef;
+        background: #fff;
+        color: #1b2d3f;
+        font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+        margin: 0;
+        -webkit-font-smoothing: antialiased;
+      }
+      .sf-page *, .sf-page *::before, .sf-page *::after { box-sizing: border-box; }
+      .sf-page a { text-decoration: none; color: inherit; }
+      .sf-wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+      .sf-serif { font-family: "Playfair Display", Georgia, serif; }
+      .sf-nav {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 24px; padding: 16px 24px; background: #08182a; color: #fff;
+      }
+      .sf-brand { display: flex; align-items: center; gap: 12px; }
+      .sf-mark {
+        display: flex; align-items: center; justify-content: center;
+        width: 40px; height: 40px; border-radius: 10px;
+        background: rgba(255,255,255,.1); color: #fff;
+        font-family: "Playfair Display", Georgia, serif; font-size: 18px; font-weight: 700;
+        border: 1px solid rgba(255,255,255,.2);
+      }
+      .sf-brand-name { font-family: "Playfair Display", Georgia, serif; font-size: 17px; font-weight: 600; line-height: 1; }
+      .sf-brand-name span { color: #9fd0f5; }
+      .sf-brand-sub { margin-top: 4px; font-size: 9px; letter-spacing: .22em; text-transform: uppercase; color: #8fa6bd; }
+      .sf-links { display: flex; gap: 4px; flex-wrap: wrap; }
+      .sf-links a { font-size: 13px; color: #cbd8e5; padding: 8px 10px; border-radius: 6px; }
+      .sf-links a:hover { color: #fff; background: rgba(255,255,255,.08); }
+      .sf-nav-cv {
+        display: inline-flex; align-items: center; gap: 8px; border-radius: 999px;
+        background: var(--sf-ocean); color: #fff !important; font-size: 13px; font-weight: 600;
+        padding: 10px 18px; white-space: nowrap;
+      }
+      .sf-hero {
+        position: relative; overflow: hidden; color: #fff;
+        background: radial-gradient(ellipse 80% 70% at 75% 40%, #17527d 0%, #0c2a47 45%, #0b1f36 100%);
+        padding: 64px 0 88px;
+      }
+      .sf-hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+      .sf-eyebrow { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; color: #a9d4f5; }
+      .sf-eyebrow::before { content: ""; height: 1px; width: 36px; background: #6fb4e6; }
+      .sf-hero h1 { font-family: "Playfair Display", Georgia, serif; font-size: 64px; line-height: .98; margin: 22px 0 0; font-weight: 700; letter-spacing: -.02em; }
+      .sf-hero h1 span { display: block; color: #7cc0ee; margin-top: 6px; }
+      .sf-role { margin: 24px 0 0; font-size: 20px; font-weight: 500; color: #fff; }
+      .sf-lead { margin: 10px 0 0; color: #c0d4e6; font-size: 16px; line-height: 1.65; max-width: 520px; }
+      .sf-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+      .sf-btn {
+        display: inline-flex; align-items: center; gap: 10px; border-radius: 999px;
+        padding: 15px 26px; font-size: 14px; font-weight: 600; background: var(--sf-ocean); color: #fff !important;
+        border: 1px solid transparent;
+      }
+      .sf-btn:hover { background: var(--sf-light); }
+      .sf-btn-ghost { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.3); }
+      .sf-btn-ghost:hover { background: rgba(255,255,255,.14); }
+      .sf-meta { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 36px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.14); font-size: 13px; color: #c6d8e8; }
+      .sf-meta span { display: inline-flex; align-items: center; gap: 8px; }
+      .sf-monogram-wrap { display: flex; align-items: center; justify-content: center; }
+      .sf-monogram {
+        width: 300px; height: 300px; border-radius: 50%;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        background: radial-gradient(circle at 35% 25%, #1d5a8b, #0f3358 70%);
+        border: 6px solid rgba(255,255,255,.1);
+        box-shadow: 0 30px 60px rgba(3,18,35,.45), inset 0 0 0 1px rgba(255,255,255,.08);
+      }
+      .sf-monogram strong { font-family: "Playfair Display", Georgia, serif; font-size: 86px; letter-spacing: -.04em; line-height: 1; }
+      .sf-monogram small { margin-top: 16px; font-size: 10px; letter-spacing: .35em; text-transform: uppercase; color: #b8dcf6; }
+      .sf-wave { position: absolute; bottom: -1px; left: 0; width: 100%; line-height: 0; }
+      .sf-wave svg { display: block; width: 100%; height: 54px; }
+      .sf-section { padding: 72px 0; }
+      .sf-section-alt { background: var(--sf-ice); }
+      .sf-kicker { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--sf-ocean); }
+      .sf-kicker::before { content: ""; width: 30px; height: 1px; background: var(--sf-light); }
+      .sf-h2 { font-family: "Playfair Display", Georgia, serif; font-size: 38px; line-height: 1.15; margin: 14px 0 0; color: var(--sf-navy); font-weight: 600; letter-spacing: -.01em; }
+      .sf-sub { margin: 16px 0 0; color: var(--sf-muted); font-size: 16px; line-height: 1.7; max-width: 620px; }
+      .sf-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+      .sf-card { background: #fff; border: 1px solid var(--sf-line); border-radius: 16px; padding: 26px; }
+      .sf-card h3 { font-family: "Playfair Display", Georgia, serif; font-size: 22px; color: var(--sf-navy); margin: 0 0 6px; }
+      .sf-card p { color: var(--sf-muted); font-size: 15px; line-height: 1.7; margin: 0 0 10px; }
+      .sf-small { color: var(--sf-muted); font-size: 14px; line-height: 1.7; }
+      .sf-quote { background: var(--sf-ice); border: 1px solid var(--sf-line); border-radius: 16px; padding: 24px; margin-top: 26px; }
+      .sf-quote p { font-family: "Playfair Display", Georgia, serif; font-size: 20px; line-height: 1.5; color: var(--sf-navy); margin: 0; }
+      .sf-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 30px; }
+      .sf-stat { border: 1px solid var(--sf-line); border-radius: 14px; padding: 20px; }
+      .sf-stat b { display: block; font-family: "Playfair Display", Georgia, serif; font-size: 34px; color: var(--sf-ocean); line-height: 1; }
+      .sf-stat span { display: block; margin-top: 8px; color: var(--sf-muted); font-size: 13px; }
+      .sf-timeline { display: grid; gap: 16px; }
+      .sf-item { background: #fff; border: 1px solid var(--sf-line); border-radius: 16px; padding: 24px; }
+      .sf-period { display: inline-block; background: var(--sf-sky); color: var(--sf-ocean); border-radius: 999px; padding: 5px 12px; font-size: 12px; font-weight: 600; }
+      .sf-item h3 { margin: 14px 0 4px; font-family: "Playfair Display", Georgia, serif; font-size: 22px; color: var(--sf-navy); }
+      .sf-org { color: var(--sf-ocean); font-weight: 600; font-size: 14px; margin: 0 0 10px; }
+      .sf-item ul { margin: 12px 0 0; padding-left: 18px; color: var(--sf-muted); font-size: 14px; line-height: 1.8; }
+      .sf-toolcards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
+      .sf-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .sf-tag { border: 1px solid var(--sf-line); background: var(--sf-ice); border-radius: 999px; padding: 6px 12px; font-size: 13px; color: var(--sf-navy); }
+      .sf-courses { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 32px; }
+      .sf-courses .sf-card { display: flex; flex-direction: column; gap: 6px; }
+      .sf-year { font-size: 12px; font-weight: 700; color: var(--sf-ocean); letter-spacing: .08em; }
+      .sf-contact { background: #0b1f36; color: #fff; }
+      .sf-contact .sf-h2 { color: #fff; }
+      .sf-contact .sf-sub { color: #b9cee2; }
+      .sf-contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+      .sf-contact-lines { margin-top: 26px; display: grid; gap: 10px; }
+      .sf-contact-line { border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.05); border-radius: 12px; padding: 14px 18px; font-size: 14px; }
+      .sf-contact-line small { display: block; color: #8fa8bf; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 4px; }
+      .sf-download-card {
+        margin-top: 22px; border: 1px solid rgba(125,190,238,.35); border-radius: 16px; padding: 22px;
+        background: linear-gradient(135deg, rgba(31,111,178,.35), rgba(31,111,178,.05));
+      }
+      .sf-download-card h3 { font-family: "Playfair Display", Georgia, serif; font-size: 22px; margin: 0 0 6px; color: #fff; }
+      .sf-download-card p { color: #c3d7e8; font-size: 14px; margin: 0 0 16px; line-height: 1.6; }
+      .sf-contact-form { background: #fff; border-radius: 16px; padding: 28px; color: #1b2d3f; }
+      .sf-contact-form h3 { font-family: "Playfair Display", Georgia, serif; color: var(--sf-navy); font-size: 26px; margin: 0 0 8px; }
+      .sf-field { margin-top: 14px; }
+      .sf-field label { display: block; font-size: 13px; font-weight: 600; color: var(--sf-navy); margin-bottom: 6px; }
+      .sf-field input, .sf-field textarea {
+        width: 100%; border: 1px solid var(--sf-line); background: var(--sf-ice); border-radius: 10px;
+        padding: 12px 14px; font: inherit; font-size: 14px; color: var(--sf-navy);
+      }
+      .sf-field textarea { resize: vertical; min-height: 104px; }
+      .sf-form-btn {
+        margin-top: 16px; width: 100%; border: 0; cursor: pointer; border-radius: 10px; padding: 14px;
+        background: var(--sf-ocean); color: #fff; font: inherit; font-size: 14px; font-weight: 600;
+      }
+      .sf-form-note { margin-top: 12px; font-size: 12px; color: var(--sf-muted); line-height: 1.6; }
+      .sf-footer { background: #08182a; color: #8fa6bd; padding: 26px 0; font-size: 13px; }
+      .sf-footer-inner { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+      .sf-footer a { color: #cfe0ef; }
+      @media (max-width: 980px) {
+        .sf-links { display: none; }
+        .sf-nav { padding: 14px 18px; }
+        .sf-hero-grid, .sf-2col, .sf-contact-grid { grid-template-columns: 1fr; }
+        .sf-monogram-wrap { order: -1; margin-bottom: 8px; }
+        .sf-monogram { width: 210px; height: 210px; }
+        .sf-monogram strong { font-size: 62px; }
+        .sf-hero h1 { font-size: 44px; }
+        .sf-toolcards { grid-template-columns: 1fr 1fr; }
+        .sf-courses { grid-template-columns: 1fr 1fr; }
+      }
+      @media (max-width: 620px) {
+        .sf-toolcards, .sf-courses, .sf-stats { grid-template-columns: 1fr; }
+        .sf-hero { padding: 40px 0 72px; }
+        .sf-hero h1 { font-size: 38px; }
+        .sf-h2 { font-size: 30px; }
+        .sf-wrap { padding: 0 18px; }
+        .sf-section { padding: 52px 0; }
+        .sf-nav-cv span { display: none; }
+        .sf-nav-cv { padding: 10px 14px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Contenido estático de respaldo: visible incluso si el JS no se ejecuta. React lo sustituye al cargar. -->
+      <div class="sf-page">
+        <nav class="sf-nav">
+          <div class="sf-brand">
+            <div class="sf-mark">EN</div>
+            <div>
+              <div class="sf-brand-name">Eduardo <span>Núñez Núñez</span></div>
+              <div class="sf-brand-sub">CV Profesional</div>
+            </div>
+          </div>
+          <div class="sf-links">
+            <a href="#perfil">Perfil</a>
+            <a href="#educacion">Educación</a>
+            <a href="#experiencia">Experiencia</a>
+            <a href="#herramientas">Herramientas</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#contacto">Contacto</a>
+          </div>
+          <a class="sf-nav-cv" href="cv-eduardo-nunez.pdf" download="CV-Eduardo-Nunez-Nunez.pdf">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 19h14"/></svg>
+            <span>Descargar CV</span>
+          </a>
+        </nav>
+
+        <header class="sf-hero">
+          <div class="sf-wrap sf-hero-grid">
+            <div>
+              <div class="sf-eyebrow">Portafolio profesional</div>
+              <h1>Eduardo <span>Núñez Núñez</span></h1>
+              <p class="sf-role">Ingeniero en Informática</p>
+              <p class="sf-lead">Diseño y desarrollo soluciones digitales sólidas, eficientes y centradas en las personas. Transformo ideas en productos tecnológicos que aportan valor real.</p>
+              <div class="sf-actions">
+                <a class="sf-btn" href="cv-eduardo-nunez.pdf" download="CV-Eduardo-Nunez-Nunez.pdf">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 19h14"/></svg>
+                  Descargar CV en PDF
+                </a>
+                <a class="sf-btn sf-btn-ghost" href="#contacto">Contactarme →</a>
+              </div>
+              <div class="sf-meta">
+                <span>✉ eduardo.nunez@email.com</span>
+                <span>◉ Madrid, España</span>
+                <span>in linkedin.com/in/eduardonunez</span>
+              </div>
+            </div>
+            <div class="sf-monogram-wrap">
+              <div class="sf-monogram">
+                <strong>EN</strong>
+                <small>Portfolio</small>
+              </div>
+            </div>
+          </div>
+          <div class="sf-wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 80L48 74.7C96 69 192 59 288 53.3C384 48 480 48 576 53.3C672 59 768 69 864 69.3C960 69 1056 59 1152 53.3C1248 48 1344 48 1392 48L1440 48V80H1392C1344 80 1248 80 1152 80C1056 80 960 80 864 80C768 80 672 80 576 80C480 80 384 80 288 80C192 80 96 80 48 80H0Z" fill="#ffffff"/></svg>
+          </div>
+        </header>
+
+        <section id="perfil" class="sf-section">
+          <div class="sf-wrap sf-2col">
+            <div>
+              <div class="sf-kicker">Perfil profesional</div>
+              <h2 class="sf-h2">Sobre mí</h2>
+              <p class="sf-sub">Una mirada rápida a mi perfil, mi forma de trabajar y lo que puedo aportar a tu equipo o proyecto.</p>
+              <div class="sf-quote">
+                <p>El buen diseño no solo se ve bien: <span style="color:#1f6fb2">funciona, comunica y resuelve.</span></p>
+              </div>
+            </div>
+            <div>
+              <p class="sf-small" style="font-size:16px">Soy <strong style="color:#0c2340">Eduardo Núñez Núñez</strong>, ingeniero en informática con más de 6 años de experiencia creando soluciones digitales que combinan funcionalidad, rendimiento y claridad.</p>
+              <p class="sf-small" style="font-size:16px">Mi enfoque parte de entender las necesidades reales de las personas y del negocio para convertirlas en productos intuitivos, accesibles y bien construidos. Me gusta trabajar en el punto donde se encuentran el diseño y el código.</p>
+              <p class="sf-small" style="font-size:16px">He participado en proyectos para startups, estudios creativos y empresas tecnológicas, colaborando con equipos multidisciplinares y aportando tanto visión técnica como sensibilidad visual.</p>
+              <div class="sf-stats">
+                <div class="sf-stat"><b>6+</b><span>Años de experiencia</span></div>
+                <div class="sf-stat"><b>30+</b><span>Proyectos completados</span></div>
+                <div class="sf-stat"><b>15+</b><span>Clientes satisfechos</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="educacion" class="sf-section sf-section-alt">
+          <div class="sf-wrap">
+            <div class="sf-kicker">Educación</div>
+            <h2 class="sf-h2">Formación académica</h2>
+            <p class="sf-sub">La base de conocimientos que sustenta mi perfil profesional y mi forma de abordar los proyectos.</p>
+            <div class="sf-timeline" style="margin-top:28px">
+              <article class="sf-item">
+                <span class="sf-period">2020 — 2021</span>
+                <h3>Máster en Desarrollo de Aplicaciones Web</h3>
+                <p class="sf-org">Universidad Politécnica de Madrid</p>
+                <p class="sf-small">Especialización en arquitectura web, desarrollo frontend y backend, y metodologías ágiles aplicadas a proyectos digitales.</p>
+              </article>
+              <article class="sf-item">
+                <span class="sf-period">2014 — 2018</span>
+                <h3>Grado en Ingeniería Informática</h3>
+                <p class="sf-org">Universidad Complutense de Madrid</p>
+                <p class="sf-small">Formación sólida en fundamentos de programación, estructuras de datos, bases de datos y desarrollo de software.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="experiencia" class="sf-section">
+          <div class="sf-wrap">
+            <div class="sf-kicker">Experiencia laboral</div>
+            <h2 class="sf-h2">Mi trayectoria profesional</h2>
+            <p class="sf-sub">Experiencia construyendo productos digitales, colaborando con equipos y aportando soluciones de valor.</p>
+            <div class="sf-timeline" style="margin-top:28px">
+              <article class="sf-item">
+                <span class="sf-period">2022 — Presente</span>
+                <h3>Ingeniero de Software Senior</h3>
+                <p class="sf-org">NovaTech Solutions</p>
+                <p class="sf-small">Lidero el desarrollo de soluciones web y productos SaaS, con foco en rendimiento, escalabilidad y calidad del software.</p>
+                <ul>
+                  <li>Implementación de un sistema de diseño que redujo el tiempo de desarrollo en un 30%.</li>
+                  <li>Mejora del rendimiento web y Core Web Vitals en productos clave.</li>
+                  <li>Coordinación técnica con equipos de producto, diseño y backend.</li>
+                </ul>
+              </article>
+              <article class="sf-item">
+                <span class="sf-period">2019 — 2022</span>
+                <h3>Ingeniero de Software</h3>
+                <p class="sf-org">Estudio Creativo Digital</p>
+                <p class="sf-small">Desarrollo de plataformas web corporativas y soluciones digitales para clientes nacionales e internacionales.</p>
+                <ul>
+                  <li>Creación de más de 20 sitios web responsive orientados a conversión.</li>
+                  <li>Colaboración estrecha con equipos de diseño y marketing.</li>
+                </ul>
+              </article>
+              <article class="sf-item">
+                <span class="sf-period">2018 — 2019</span>
+                <h3>Desarrollador Junior</h3>
+                <p class="sf-org">StartupLab</p>
+                <p class="sf-small">Primeros pasos profesionales participando en el desarrollo de productos digitales y aplicaciones web.</p>
+                <ul>
+                  <li>Maquetación y desarrollo de interfaces con HTML, CSS y JavaScript.</li>
+                  <li>Mantenimiento y optimización de proyectos existentes.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="herramientas" class="sf-section sf-section-alt">
+          <div class="sf-wrap">
+            <div class="sf-kicker">Herramientas</div>
+            <h2 class="sf-h2">Tecnologías y competencias</h2>
+            <p class="sf-sub">Un conjunto de herramientas que utilizo a diario para diseñar, desarrollar y lanzar productos digitales de calidad.</p>
+            <div class="sf-toolcards">
+              <div class="sf-card">
+                <h3>Desarrollo Frontend</h3>
+                <p>Tecnologías que uso para construir interfaces modernas y eficientes.</p>
+                <div class="sf-tags">
+                  <span class="sf-tag">React</span><span class="sf-tag">TypeScript</span><span class="sf-tag">JavaScript</span><span class="sf-tag">HTML5</span><span class="sf-tag">CSS3</span><span class="sf-tag">Tailwind CSS</span><span class="sf-tag">Next.js</span>
+                </div>
+              </div>
+              <div class="sf-card">
+                <h3>Diseño &amp; Producto</h3>
+                <p>Herramientas para diseñar experiencias centradas en el usuario.</p>
+                <div class="sf-tags">
+                  <span class="sf-tag">Figma</span><span class="sf-tag">Adobe XD</span><span class="sf-tag">Diseño UI/UX</span><span class="sf-tag">Prototipado</span><span class="sf-tag">Design Systems</span>
+                </div>
+              </div>
+              <div class="sf-card">
+                <h3>Herramientas &amp; Otros</h3>
+                <p>Tecnologías complementarias para el flujo de trabajo diario.</p>
+                <div class="sf-tags">
+                  <span class="sf-tag">Git / GitHub</span><span class="sf-tag">Node.js</span><span class="sf-tag">SQL</span><span class="sf-tag">WordPress</span><span class="sf-tag">Metodologías Ágiles</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="cursos" class="sf-section">
+          <div class="sf-wrap">
+            <div class="sf-kicker">Cursos</div>
+            <h2 class="sf-h2">Formación complementaria</h2>
+            <p class="sf-sub">Certificaciones y cursos que han reforzado mis habilidades y ampliado mi visión profesional.</p>
+            <div class="sf-courses">
+              <div class="sf-card">
+                <span class="sf-year">2023</span>
+                <h3>Certificación Profesional en UX Design</h3>
+                <p class="sf-org">Google / Coursera</p>
+                <p class="sf-small">Investigación de usuarios, wireframing y prototipado.</p>
+              </div>
+              <div class="sf-card">
+                <span class="sf-year">2022</span>
+                <h3>Advanced React Patterns</h3>
+                <p class="sf-org">Frontend Masters</p>
+                <p class="sf-small">Patrones avanzados de composición y rendimiento en React.</p>
+              </div>
+              <div class="sf-card">
+                <span class="sf-year">2021</span>
+                <h3>Diseño de Interfaces Web Responsive</h3>
+                <p class="sf-org">Platzi</p>
+                <p class="sf-small">Diseño adaptable, accesibilidad y buenas prácticas visuales.</p>
+              </div>
+              <div class="sf-card">
+                <span class="sf-year">2020</span>
+                <h3>Scrum Master Certification</h3>
+                <p class="sf-org">Scrum Alliance</p>
+                <p class="sf-small">Gestión ágil de proyectos y trabajo en equipo.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contacto" class="sf-section sf-contact">
+          <div class="sf-wrap sf-contact-grid">
+            <div>
+              <div class="sf-kicker" style="color:#9fd0f5">Contacto</div>
+              <h2 class="sf-h2">Hablemos</h2>
+              <p class="sf-sub">Si tienes un proyecto en mente, una vacante o simplemente quieres saludar, estaré encantado de leerte.</p>
+              <div class="sf-contact-lines">
+                <div class="sf-contact-line"><small>Email</small><a href="mailto:eduardo.nunez@email.com">eduardo.nunez@email.com</a></div>
+                <div class="sf-contact-line"><small>Teléfono</small><a href="tel:+34612345678">+34 612 345 678</a></div>
+                <div class="sf-contact-line"><small>Ubicación</small>Madrid, España</div>
+                <div class="sf-contact-line"><small>LinkedIn</small><a href="https://www.linkedin.com/in/eduardonunez" target="_blank" rel="noreferrer">linkedin.com/in/eduardonunez</a></div>
+              </div>
+              <div class="sf-download-card">
+                <h3>¿Prefieres mi CV en PDF?</h3>
+                <p>Descarga una copia completa con toda mi información profesional.</p>
+                <a class="sf-btn" href="cv-eduardo-nunez.pdf" download="CV-Eduardo-Nunez-Nunez.pdf">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 19h14"/></svg>
+                  Descargar CV en PDF
+                </a>
+              </div>
+            </div>
+            <div class="sf-contact-form">
+              <h3>¿Trabajamos juntos?</h3>
+              <p class="sf-small">Completa el formulario y te responderé lo antes posible.</p>
+              <div class="sf-field">
+                <label for="sf-name">Nombre</label>
+                <input id="sf-name" type="text" placeholder="Tu nombre" />
+              </div>
+              <div class="sf-field">
+                <label for="sf-email">Email</label>
+                <input id="sf-email" type="email" placeholder="tu@email.com" />
+              </div>
+              <div class="sf-field">
+                <label for="sf-message">Mensaje</label>
+                <textarea id="sf-message" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+              </div>
+              <a class="sf-form-btn" href="mailto:eduardo.nunez@email.com" style="display:block;text-align:center">Enviar mensaje →</a>
+              <p class="sf-form-note">También puedes escribirme directamente a eduardo.nunez@email.com.</p>
+            </div>
+          </div>
+        </section>
+
+        <footer class="sf-footer">
+          <div class="sf-wrap sf-footer-inner">
+            <span>© 2026 Eduardo Núñez Núñez. Todos los derechos reservados.</span>
+            <a href="cv-eduardo-nunez.pdf" download="CV-Eduardo-Nunez-Nunez.pdf">Descargar CV en PDF</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
